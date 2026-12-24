@@ -128,13 +128,56 @@
       "id": "zambla-alben",
       "nome": "Zambla e Alben",
       "zona": "Passo di Zambla e Conca dell’Alben, raggio 5 km",
-      "stato": "in preparazione",
+      "stato": "pubblicata",
       "base": "carte/zambla-alben/",
+      "elenco": "tiles.json",
+      "modello": "t/{z}/{x}_{y}.webp",
+      "pixel": 512,
+      "zoom": {
+        "min": 1,
+        "max": 7,
+        "nativoMin": 1,
+        "nativoMax": 5
+      },
+      "geo": {
+        "epsg": 32632,
+        "x0": 555256,
+        "y1": 5086855,
+        "risoluzione": 0.7,
+        "larghezza": 16690,
+        "altezza": 15470,
+        "geoide": 48
+      },
+      "vista": {
+        "e": 561300,
+        "n": 5081300,
+        "zoom": 4.25
+      },
+      "legenda": {
+        "immagine": "legenda.webp",
+        "testo": [
+          "I sentieri seguono i tracciati di OpenStreetMap. Una traccia sulla carta non garantisce che il sentiero sia percorribile."
+        ]
+      },
+      "fonti": [
+        [
+          "Base della carta",
+          "Regione Lombardia. CTR 1980–1994, database topografico, DTM 5×5, strade agrosilvopastorali."
+        ],
+        [
+          "Tracciati dei sentieri",
+          "© OpenStreetMap contributors, licenza ODbL, dati del 24/12/2026."
+        ]
+      ],
       "percorsi": {
         "url": "percorsi/zambla-alben.json",
         "peso": 508845,
         "impronta": "d8d12503e367037953ae4b1e35f79ceeffd2dc9c2e7573ee38913e54fb8807b7"
-      }
+      },
+      "versione": 1,
+      "peso": 49861382,
+      "riquadri": 1113,
+      "impronta": "6280911d0d2ecd99f9ec9888e5b239ff6d7d46733b1dec28f2dfa1b363da8617"
     }
   ]
 }
