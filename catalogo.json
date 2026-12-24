@@ -1,0 +1,140 @@
+{
+  "formato": 1,
+  "carte": [
+    {
+      "id": "serina",
+      "nome": "Carta Serina",
+      "zona": "Costa Serina e Cornalba",
+      "stato": "pubblicata",
+      "base": "../carta-serina/",
+      "versione": 2,
+      "peso": 17977129,
+      "riquadri": 636,
+      "impronta": "74c90bf9c7e2b3e14ebfc772b2747a3947d7be9cc11f1b9eecb30179285d3fda",
+      "elenco": "tiles.json",
+      "modello": "t/{z}/{x}_{y}.webp",
+      "pixel": 512,
+      "zoom": {
+        "min": 1,
+        "max": 7,
+        "nativoMin": 1,
+        "nativoMax": 5
+      },
+      "geo": {
+        "epsg": 32632,
+        "x0": 555200,
+        "y1": 5080800,
+        "risoluzione": 0.7,
+        "larghezza": 8786,
+        "altezza": 13000,
+        "geoide": 48
+      },
+      "vista": {
+        "e": 558280,
+        "n": 5075330,
+        "zoom": 4.25
+      },
+      "legenda": {
+        "immagine": "legenda.webp",
+        "testo": [
+          "I sentieri seguono i tracciati di OpenStreetMap. Una traccia sulla carta non garantisce che il sentiero sia percorribile.",
+          "Dove più percorsi coincidono prevale il sentiero CAI, poi i sentieri colorati, poi tutto il resto, strade comprese. Più sentieri colorati sullo stesso tratto hanno i colori alternati."
+        ]
+      },
+      "fonti": [
+        [
+          "Carte comunali",
+          "Comune di Costa Serina, carta dei sentieri 2010 e pieghevole con cartina dei sentieri 2024. Da qui vengono i sette sentieri colorati, con il ramo Blu del Nespello e il ramo Verde di Labiol."
+        ],
+        [
+          "Tracciati dei sentieri",
+          "© OpenStreetMap contributors, licenza ODbL, estratto Geofabrik del 22/12/2026."
+        ],
+        [
+          "Sentieri CAI",
+          "CAI Bergamo, licenza IODL 2.0."
+        ],
+        [
+          "Base della carta",
+          "Regione Lombardia. Carta tecnica regionale 1980–1994, database topografico (strade), modello del terreno 5×5 m (ombre), catasto dei sentieri REL di settembre 2026 (via ferrata), strade agrosilvopastorali SIVASP, confini comunali."
+        ],
+        [
+          "Verifica dei sentieri colorati",
+          "cartina pubblicata dal sito La Via Mercatorum."
+        ]
+      ],
+      "percorsi": {
+        "url": "percorsi/serina.json",
+        "peso": 370400,
+        "impronta": "50e520c291cb62ae66c29b4009286ae47d4848ad81ba282c7811c0eb2f1d2270"
+      }
+    },
+    {
+      "id": "avaro",
+      "nome": "Carta Avaro",
+      "zona": "Piani dell’Avaro e dintorni, raggio 5 km",
+      "stato": "pubblicata",
+      "base": "carte/avaro/",
+      "elenco": "tiles.json",
+      "modello": "t/{z}/{x}_{y}.webp",
+      "pixel": 512,
+      "zoom": {
+        "min": 1,
+        "max": 7,
+        "nativoMin": 1,
+        "nativoMax": 5
+      },
+      "geo": {
+        "epsg": 32632,
+        "x0": 541179,
+        "y1": 5100071,
+        "risoluzione": 0.7,
+        "larghezza": 14420,
+        "altezza": 14420,
+        "geoide": 48
+      },
+      "vista": {
+        "e": 546225,
+        "n": 5095024,
+        "zoom": 4.25
+      },
+      "legenda": {
+        "immagine": "legenda.webp",
+        "testo": [
+          "I sentieri seguono i tracciati di OpenStreetMap. Una traccia sulla carta non garantisce che il sentiero sia percorribile."
+        ]
+      },
+      "fonti": [
+        [
+          "Base della carta",
+          "Regione Lombardia. CTR 1980–1994, database topografico, DTM 5×5, strade agrosilvopastorali."
+        ],
+        [
+          "Tracciati dei sentieri",
+          "© OpenStreetMap contributors, licenza ODbL, dati del 24/12/2026."
+        ]
+      ],
+      "percorsi": {
+        "url": "percorsi/avaro.json",
+        "peso": 347460,
+        "impronta": "a90f492a65fe55cc605f4aa2cd148d0e7ef8cdb29af8df6445bc6c867719b9a7"
+      },
+      "versione": 1,
+      "peso": 42016636,
+      "riquadri": 906,
+      "impronta": "82b20ea07ebc3158c22258c6f14a0e81354898823b343fc588fc8d0802a295ca"
+    },
+    {
+      "id": "zambla-alben",
+      "nome": "Zambla e Alben",
+      "zona": "Passo di Zambla e Conca dell’Alben, raggio 5 km",
+      "stato": "in preparazione",
+      "base": "carte/zambla-alben/",
+      "percorsi": {
+        "url": "percorsi/zambla-alben.json",
+        "peso": 508845,
+        "impronta": "d8d12503e367037953ae4b1e35f79ceeffd2dc9c2e7573ee38913e54fb8807b7"
+      }
+    }
+  ]
+}
